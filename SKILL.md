@@ -7,6 +7,12 @@ description: Use when proposing or discussing names in conversation. Distinguish
 
 When a name comes up, establish who introduced it and whether the user has adopted or rejected it. Apply the provisional marker to in-scope assistant-invented names. The scope and state rules below cover conversational uses and artifact metadata.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| チャット回答 | 会話で名称を提案・検討する |
+
 ## Purpose
 
 Keep a conversational name invented by the assistant provisional until the user adopts it. Repeated use by the assistant does not establish adoption.
